@@ -6,7 +6,7 @@
 
 **Mac（macOS 12 及以上，Apple 芯片和 Intel 通用）**：到 [Releases](../../releases) 下载最新的 DMG，打开后把 RaNetChecker 拖进“应用程序”。安装包有 Developer ID 签名，并通过了 Apple 公证。
 
-**iPhone、iPad（iOS / iPadOS 15 及以上）**：通过 TestFlight 测试，邀请链接开放后写在这里。
+**iPhone、iPad（iOS / iPadOS 15 及以上）**：先安装 Apple 的 TestFlight，再打开[测试邀请](https://testflight.apple.com/join/Pp1Ekg9Q)。1.0.0 正在等 Apple 审核，通过后才能安装。
 
 想核对下载是否完整，把 DMG 和 `SHA256SUMS.txt` 放在同一个文件夹，在终端运行：
 
