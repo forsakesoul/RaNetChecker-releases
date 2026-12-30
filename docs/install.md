@@ -21,19 +21,19 @@
 Debian、Ubuntu，在下载目录运行：
 
 ```bash
-sudo apt install ./ranetchecker_1.0.0_amd64.deb
+sudo apt install ./ranetchecker_1.0.1_amd64.deb
 ```
 
 Fedora、RHEL：
 
 ```bash
-sudo dnf install ./ranetchecker-1.0.0-1.x86_64.rpm
+sudo dnf install ./ranetchecker-1.0.1-1.x86_64.rpm
 ```
 
 用 deb 或 rpm 安装时，缺的组件会自动装上。用 tar.gz 时要自己先装好：
 
 ```bash
-mkdir ranetchecker && tar -xzf ranetchecker-1.0.0-linux-amd64.tar.gz -C ranetchecker
+mkdir ranetchecker && tar -xzf ranetchecker-1.0.1-linux-amd64.tar.gz -C ranetchecker
 ./ranetchecker/ranetchecker
 ```
 
@@ -58,5 +58,5 @@ shasum -a 256 --ignore-missing -c SHA256SUMS.txt
 Windows，在 PowerShell 里运行，再和 `SHA256SUMS.txt` 里同名文件那一行对比：
 
 ```powershell
-Get-FileHash .\ranetchecker-setup-1.0.0-amd64.exe
+Get-FileHash .\ranetchecker-setup-1.0.1-amd64.exe
 ```
