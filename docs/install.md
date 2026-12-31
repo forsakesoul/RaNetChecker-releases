@@ -43,7 +43,7 @@ ARM64 电脑把文件名里的 `amd64` 换成 `arm64`，`x86_64` 换成 `aarch64
 
 ## iPhone 和 iPad
 
-需要 iOS / iPadOS 15 及以上。先从 App Store 安装 Apple 的 TestFlight，再打开[测试邀请](https://testflight.apple.com/join/Pp1Ekg9Q)。1.0.0 正在等 Apple 审核，通过后才能安装。
+需要 iOS / iPadOS 15 及以上。先从 App Store 安装 Apple 的 TestFlight，再打开[测试邀请](https://testflight.apple.com/join/Pp1Ekg9Q)。打开链接即可安装 1.0.0；1.0.1（含自定义 DNS）已提交 TestFlight 审核，通过后在 TestFlight 里更新。
 
 ## 核对下载是否完整
 

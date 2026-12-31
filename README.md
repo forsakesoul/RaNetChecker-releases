@@ -78,7 +78,7 @@
 ### 其他能力
 
 - **协议**：HTTP/2 自动、强制 HTTP/1.1、强制 HTTP/2
-- **DNS**：系统 DNS、6 个公共 DNS 中的一个，或自己填一个 IPv4 或 IPv6 地址（iPhone、iPad 要等 1.0.1）
+- **DNS**：系统 DNS、6 个公共 DNS 中的一个，或自己填一个 IPv4 或 IPv6 地址（iPhone、iPad 从 1.0.1 起支持）
 - **地址**：IPv4 或 IPv6，也可以直接输入局域网地址
 - **User-Agent**：常见浏览器预设，或自己填写
 - **公网 IP**：显示本机的 IPv4 和 IPv6 公网地址
@@ -90,7 +90,7 @@
 | Mac | macOS 12 及以上，Apple 芯片和 Intel 通用 | 已通过 Apple 公证 |
 | Windows | Windows 10 及以上，x64 和 ARM64 | 没有代码签名 |
 | Linux | Debian 12、Ubuntu 22.04、Fedora 36、RHEL 9 及以上，x64 和 ARM64 | 需要 GTK 3 和 WebKitGTK 4.1 |
-| iPhone、iPad | iOS / iPadOS 15 及以上 | TestFlight 测试，1.0.0 正在等 Apple 审核 |
+| iPhone、iPad | iOS / iPadOS 15 及以上 | TestFlight 测试，1.0.0 可安装，1.0.1 等 TestFlight 审核 |
 
 - 只读取响应头，不跟随跳转，不代表网页内容能完整加载。
 - Windows 和 Linux 版通过了自动测试，但没有在真实电脑上逐项试用；ARM64 版只编译和核对过，没有运行过。
@@ -107,7 +107,7 @@
 | Debian、Ubuntu | `_amd64.deb`，ARM 选 `_arm64.deb` | `sudo apt install ./文件名` |
 | Fedora、RHEL | `.x86_64.rpm`，ARM 选 `.aarch64.rpm` | `sudo dnf install ./文件名` |
 | 其他 Linux | `-linux-amd64.tar.gz`，ARM 选 `-linux-arm64.tar.gz` | 解压后运行 `ranetchecker` |
-| iPhone、iPad | [TestFlight 邀请](https://testflight.apple.com/join/Pp1Ekg9Q) | 先安装 Apple 的 TestFlight，审核通过后才能安装 |
+| iPhone、iPad | [TestFlight 邀请](https://testflight.apple.com/join/Pp1Ekg9Q) | 先安装 Apple 的 TestFlight，打开链接即可安装 1.0.0；1.0.1 已提交 TestFlight 审核，通过后在 TestFlight 里更新 |
 
 Windows 提示“未知发布者”、缺少 WebView2，或者想核对下载是否完整，见[安装说明](docs/install.md)。
 
